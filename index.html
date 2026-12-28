@@ -3,54 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Omar Hedfi | DevSecOps &amp; SOC engineering student</title>
-<meta name="claude:search" content="Personal portfolio website of a cybersecurity engineering student, in English. Visitors read his availability for an internship, freelance and remote work, browse security projects, an interactive DevSecOps pipeline explainer, experience, skills and contact links. Bold poster look in vermilion, black and white with an animated security operations network map. Also called a resume site, personal homepage or developer portfolio.">
-<meta name="description" content="Omar Hedfi, cybersecurity engineering student in Tunis. DevSecOps, SOC and applied AI. Open to an end-of-studies internship (PFE, Feb to Jun 2027), freelance missions and remote roles, full-time or part-time.">
+<title>Omar Hedfi | DevSecOps, AI and cybersecurity</title>
+<meta name="claude:search" content="Personal portfolio website of a cybersecurity engineering student, in English, themed as a secure DevSecOps pipeline and a security operations console. Visitors read a playful scan report of his profile, his availability for an internship, freelance and remote work, his student branch leadership and training, projects, a simulated AI alert triage demo, a pipeline explainer and an interactive terminal. Dark console look in black and vermilion. Also called a resume site, developer portfolio or hacker style homepage.">
+<meta name="description" content="Omar Hedfi: DevSecOps, SOC and AI security. Chair of the IEEE iTeam University Student Branch for 2027 and DevSecOps trainer. Open to an end-of-studies internship (PFE, Feb to Jun 2027), freelance missions and remote roles.">
 <meta name="author" content="Omar HEDFI">
-<meta name="theme-color" content="#ff4a1c">
+<meta name="theme-color" content="#0f0b0a">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Omar Hedfi | DevSecOps &amp; SOC engineering student">
-<meta property="og:description" content="Secure CI/CD pipelines, Wazuh SOC labs and AI-assisted alert triage. Open to a PFE internship, freelance missions and remote roles.">
+<meta property="og:title" content="Omar Hedfi | DevSecOps, AI and cybersecurity">
+<meta property="og:description" content="Secure pipelines, Wazuh SOC labs and local AI triage agents. IEEE iTeam University SB Chair 2027. Open to a PFE internship, freelance missions and remote roles.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#home" aria-label="Omar Hedfi, back to top">
+    <a class="brand" href="#whoami" aria-label="Omar Hedfi, back to top">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M8 10v12M8 16h7M15 10v12M19 10v12M19 16h5M24 10v12"/></svg>
-      <span>Omar Hedfi</span>
+      <span>omar<b>@</b>hedfi</span>
     </a>
-    <nav class="scroll" aria-label="Sections">
+    <nav class="stagesnav scroll" aria-label="Sections" id="nav">
+      <a href="#scan">Profile</a>
       <a href="#open">Availability</a>
+      <a href="#lead">Leadership</a>
       <a href="#work">Work</a>
-      <a href="#pipeline">Pipeline</a>
+      <a href="#ai">AI triage</a>
       <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="cta">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
 </header>
 
-<main id="home">
+<main>
 
-<section class="hero">
+<section id="whoami" class="hero">
   <div class="hero-text">
-    <p class="status"><span class="dot" aria-hidden="true"></span>Available from February 2027</p>
+    <div class="boot" aria-hidden="true">
+      <p><i>$</i> ssh guest@hedfi.dev</p>
+      <p class="ok">[ ok ] pipeline green · 0 critical findings</p>
+      <p><i>$</i> whoami</p>
+    </div>
     <h1>Omar Hedfi</h1>
-    <p class="lead">Cybersecurity engineering student. I build secure CI/CD pipelines, Wazuh SOC labs and local AI agents that help analysts triage alerts faster.</p>
-    <ul class="open-list">
-      <li><b>End-of-studies internship (PFE)</b><span>1 Feb to 5 Jun 2027, SOC or DevSecOps with AI</span></li>
-      <li><b>Freelance missions</b><span>Pipelines, containers, SIEM, labs</span></li>
-      <li><b>Remote roles</b><span>Full-time or part-time, from Tunis (UTC+1)</span></li>
+    <p class="role">DevSecOps <em>·</em> SOC <em>·</em> AI security</p>
+    <p class="lead">I build pipelines that refuse to ship vulnerable code, SOC labs that watch every node, and local AI agents that turn noisy alerts into clear decisions.</p>
+    <ul class="badges">
+      <li><b>Chair, IEEE iTeam University SB</b><span>2027 term</span></li>
+      <li><b>DevSecOps trainer</b><span>iTeam TechPlus bootcamp</span></li>
+      <li class="live"><b>Open to work</b><span>PFE internship · freelance · remote</span></li>
     </ul>
     <div class="actions">
-      <a class="btn solid" href="#contact">Get in touch</a>
+      <a class="btn solid" href="#contact">Hire me</a>
       <a class="btn" href="https://drive.google.com/file/d/1zoXGMwgizxMh3oH_hVwpM7hFqREOppgG/view?usp=drive_link" target="_blank" rel="noopener">View my CV</a>
     </div>
   </div>
@@ -66,58 +73,19 @@
         <path id="p6" d="M500 200 C 500 250, 500 280, 500 318"/>
         <path id="alert" d="M300 120 C 300 160, 300 180, 300 200 M300 200 C 330 220, 340 236, 352 238 C 410 210, 440 180, 480 168 M500 200 C 500 250, 500 280, 500 318"/>
       </defs>
-
-      <g class="grid">
-        <path d="M0 65H600M0 130H600M0 195H600M0 260H600M0 325H600M0 390H600M0 455H600M75 0V520M150 0V520M225 0V520M300 0V520M375 0V520M450 0V520M525 0V520"/>
-      </g>
-
-      <g class="links">
-        <use href="#p1"/><use href="#p2"/><use href="#p3"/><use href="#p4"/><use href="#p5"/><use href="#p6"/>
-      </g>
-
+      <g class="grid"><path d="M0 65H600M0 130H600M0 195H600M0 260H600M0 325H600M0 390H600M0 455H600M75 0V520M150 0V520M225 0V520M300 0V520M375 0V520M450 0V520M525 0V520"/></g>
+      <g class="links"><use href="#p1"/><use href="#p2"/><use href="#p3"/><use href="#p4"/><use href="#p5"/><use href="#p6"/></g>
       <g class="radar">
-        <circle cx="300" cy="262" r="120"/>
-        <circle cx="300" cy="262" r="88"/>
+        <circle cx="300" cy="262" r="120"/><circle cx="300" cy="262" r="88"/>
         <path class="sweep" d="M300 262 L300 142 A120 120 0 0 1 404 202 Z"/>
       </g>
-
-      <g class="node">
-        <rect x="35" y="44" width="120" height="48" rx="10"/>
-        <text x="95" y="66">git push</text>
-        <text class="sub" x="95" y="82">GitHub</text>
-      </g>
-      <g class="node">
-        <rect x="35" y="214" width="120" height="72" rx="10"/>
-        <text x="95" y="240">CI gate</text>
-        <text class="sub" x="95" y="257">SAST · SCA</text>
-        <text class="sub" x="95" y="272">image scan</text>
-      </g>
-      <g class="node core">
-        <circle cx="300" cy="262" r="58"/>
-        <text x="300" y="258">wazuh</text>
-        <text class="sub" x="300" y="276">k3s master</text>
-      </g>
-      <g class="node">
-        <rect x="245" y="72" width="110" height="48" rx="10"/>
-        <text x="300" y="94">worker-01</text>
-        <text class="sub" x="300" y="110">agent · FIM</text>
-      </g>
-      <g class="node">
-        <rect x="245" y="410" width="110" height="48" rx="10"/>
-        <text x="300" y="432">worker-02</text>
-        <text class="sub" x="300" y="448">agent · FIM</text>
-      </g>
-      <g class="node ai">
-        <rect x="440" y="136" width="120" height="64" rx="32"/>
-        <text x="500" y="164">AI triage</text>
-        <text class="sub" x="500" y="181">local LLM</text>
-      </g>
-      <g class="node">
-        <rect x="445" y="318" width="110" height="48" rx="10"/>
-        <text x="500" y="340">analyst</text>
-        <text class="sub" x="500" y="356">verdict</text>
-      </g>
-
+      <g class="node"><rect x="35" y="44" width="120" height="48" rx="10"/><text x="95" y="66">git push</text><text class="sub" x="95" y="82">GitHub</text></g>
+      <g class="node"><rect x="35" y="214" width="120" height="72" rx="10"/><text x="95" y="240">CI gate</text><text class="sub" x="95" y="257">SAST · SCA</text><text class="sub" x="95" y="272">image scan</text></g>
+      <g class="node core"><circle cx="300" cy="262" r="58"/><text x="300" y="258">wazuh</text><text class="sub" x="300" y="276">soc master</text></g>
+      <g class="node"><rect x="245" y="72" width="110" height="48" rx="10"/><text x="300" y="94">worker-01</text><text class="sub" x="300" y="110">agent · FIM</text></g>
+      <g class="node"><rect x="245" y="410" width="110" height="48" rx="10"/><text x="300" y="432">worker-02</text><text class="sub" x="300" y="448">agent · FIM</text></g>
+      <g class="node ai"><rect x="440" y="136" width="120" height="64" rx="32"/><text x="500" y="164">AI triage</text><text class="sub" x="500" y="181">ollama</text></g>
+      <g class="node"><rect x="445" y="318" width="110" height="48" rx="10"/><text x="500" y="340">analyst</text><text class="sub" x="500" y="356">verdict</text></g>
       <g class="packets">
         <circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
         <circle r="5"><animateMotion dur="2s" begin="0.6s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
@@ -125,67 +93,132 @@
         <circle r="5"><animateMotion dur="2.2s" begin="1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
         <circle r="5"><animateMotion dur="2.6s" begin="1.4s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
       </g>
-      <circle class="alert" r="9"><animateMotion dur="4.5s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#alert"/></animateMotion></circle>
+      <circle class="alert" r="9"><animateMotion dur="4.5s" repeatCount="indefinite"><mpath href="#alert"/></animateMotion></circle>
     </svg>
     <figcaption>
-      <span class="feed-title">Lab event feed, simulated</span>
+      <span class="feed-title">live lab feed · simulated</span>
       <ol id="feed" class="feed" aria-live="off">
         <li>worker-01 · FIM · /etc/passwd checksum changed</li>
-        <li>AI triage · severity medium · user added by admin</li>
+        <li>AI triage · severity medium · new local user, check change ticket</li>
       </ol>
     </figcaption>
   </figure>
 </section>
 
-<section id="open" class="band dark">
+<section id="scan" class="band">
   <div class="wrap">
+    <p class="cmd"><i>$</i> trivy image omar-hedfi:2027</p>
+    <h2>Profile scan: quality gate passed</h2>
+    <div class="scan">
+      <div class="report" role="table" aria-label="Profile scan, written as a security scanner report">
+        <p class="report-head">omar-hedfi:2027 (tunis, remote-ready)<br><span>Total: 0 (CRITICAL: 0, HIGH: 0) · Quality gate: <b>PASSED</b></span></p>
+        <div class="row th" role="row"><span role="columnheader">Component</span><span role="columnheader">Installed</span><span role="columnheader">Status</span></div>
+        <div class="row" role="row"><span role="cell">devsecops</span><span role="cell">Jenkins, GitHub Actions, SonarQube, ZAP, Trivy</span><span role="cell" class="s ok">ok</span></div>
+        <div class="row" role="row"><span role="cell">soc</span><span role="cell">Wazuh SIEM/XDR, EDR, FIM, log analysis</span><span role="cell" class="s ok">ok</span></div>
+        <div class="row" role="row"><span role="cell">ai</span><span role="cell">Ollama, local LLM triage agents</span><span role="cell" class="s ok">ok</span></div>
+        <div class="row" role="row"><span role="cell">cloud</span><span role="cell">Docker, Kubernetes, K3s, OpenStack, KVM</span><span role="cell" class="s ok">ok</span></div>
+        <div class="row" role="row"><span role="cell">network</span><span role="cell">Cisco CCNA 1 to 3, VPN, TCP/IP</span><span role="cell" class="s ok">ok</span></div>
+        <div class="row" role="row"><span role="cell">leadership</span><span role="cell">IEEE SB Chair 2027, DevSecOps trainer</span><span role="cell" class="s ok">ok</span></div>
+        <div class="row" role="row"><span role="cell">english</span><span role="cell">Professional, IELTS B2+ in progress</span><span role="cell" class="s up">upgrading</span></div>
+      </div>
+      <ul class="figures">
+        <li><b>3</b><span>internships in security, DevSecOps and networks</span></li>
+        <li><b>6</b><span>certifications: Cisco CCNA 1 to 3, CyberOps, DevNet, AWS Academy</span></li>
+        <li><b>2</b><span>degrees in progress: engineering and a security master's</span></li>
+        <li><b>2027</b><span>Chair of the IEEE iTeam University Student Branch</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="open" class="band alt">
+  <div class="wrap">
+    <p class="cmd"><i>$</i> kubectl get availability</p>
     <h2>Open to work, three ways</h2>
-    <p class="intro">I am finishing a cybersecurity master's and an engineering degree. I work in English and French, and I am comfortable working remotely with distributed teams.</p>
+    <p class="intro">I work in English and French and I am used to remote, async collaboration. Based in Tunis on UTC+1, a full working day of overlap with Europe.</p>
     <div class="ways">
       <article>
-        <h3>PFE internship</h3>
-        <p class="big">Feb to Jun 2027</p>
-        <p>A four-month end-of-studies internship, 1 February to 5 June 2027, in a SOC or DevSecOps team that uses AI. Remote worldwide or on site in Tunisia, ideally with a view to hiring.</p>
+        <p class="pod"><span class="pulse" aria-hidden="true"></span>pfe-internship · <b>Ready</b></p>
+        <h3>End-of-studies internship (PFE)</h3>
+        <p class="big">1 Feb to 5 Jun 2027</p>
+        <p>Four months in a SOC or DevSecOps team that uses AI, ideally with a view to hiring. Remote worldwide or on site in Tunisia.</p>
       </article>
       <article>
+        <p class="pod"><span class="pulse" aria-hidden="true"></span>freelance · <b>Ready</b></p>
         <h3>Freelance missions</h3>
-        <p class="big">Short, scoped work</p>
-        <p>Secure CI/CD with SAST, SCA and image scanning; Docker and Kubernetes deployments; Wazuh setup; virtual labs on KVM or OpenStack; network and SDN simulation.</p>
+        <p class="big">Scoped, hands-on</p>
+        <p>Secure CI/CD with SAST, SCA and image scanning; Docker and Kubernetes deployments; Wazuh setup; virtual labs on KVM or OpenStack; network and SDN simulation; security training sessions.</p>
       </article>
       <article>
+        <p class="pod"><span class="pulse" aria-hidden="true"></span>remote-job · <b>Ready</b></p>
         <h3>Remote jobs</h3>
         <p class="big">Full or part time</p>
-        <p>Junior DevSecOps, cloud security or SOC analyst roles. I work from Tunis on UTC+1, which overlaps with most of Europe for the whole working day.</p>
+        <p>Junior DevSecOps, cloud security or SOC analyst roles, fully remote.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section id="lead" class="band lead-band">
+  <div class="wrap">
+    <p class="cmd"><i>$</i> cat leadership.log</p>
+    <div class="lead-grid">
+      <div class="chair">
+        <p class="chair-year">2027</p>
+        <h2>Chair, IEEE iTeam University Student Branch</h2>
+        <p>I lead our student branch for the 2027 term. My plan: bring the branch to every national and international IEEE competition we can enter, push our members into CTFs and security challenges, and keep the hands-on DevSecOps training going.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <p class="when">Oct 2026 · Trainer</p>
+          <h3>iTeam TechPlus DevSecOps bootcamp</h3>
+          <p>Taught engineering students at the IEEE iTeam University SB bootcamp.</p>
+          <ul class="points">
+            <li><b>Security Checks &amp; Scans:</b> SAST with SonarQube and DAST with OWASP ZAP, wired into GitHub Actions.</li>
+            <li><b>Continuous Monitoring:</b> Prometheus, Grafana and alerting for a containerized app.</li>
+          </ul>
+        </li>
+        <li>
+          <p class="when">Dec 2026 · Competition</p>
+          <h3>IAS Challenge, TSYP14 (IEEE)</h3>
+          <p>With our team NextGuard, I took Industrial CyberGuard to phase 2 in Hammamet.</p>
+        </li>
+        <li>
+          <p class="when">2027 · Branch goals</p>
+          <h3>Competitions and CTFs</h3>
+          <p>IEEE challenges, national and international CTFs, and more security training for our members.</p>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
 <section id="work" class="band">
   <div class="wrap">
+    <p class="cmd"><i>$</i> git log --projects</p>
     <h2>Selected work</h2>
 
     <article class="feature">
       <div class="feature-art" aria-hidden="true">
         <svg viewBox="0 0 400 260">
-          <path class="ln" d="M200 60V110M120 190L175 150M280 190L225 150"/>
-          <circle class="fill" cx="200" cy="130" r="38"/>
+          <path class="ln" d="M200 60V92M120 190L168 160M280 190L232 160"/>
           <circle class="ring" cx="200" cy="130" r="62"/>
-          <rect class="box" x="160" y="22" width="80" height="38" rx="8"/>
+          <circle class="fill" cx="200" cy="130" r="38"/>
+          <rect class="box" x="150" y="22" width="100" height="38" rx="8"/>
           <rect class="box" x="70" y="190" width="100" height="40" rx="8"/>
           <rect class="box" x="230" y="190" width="100" height="40" rx="8"/>
-          <path class="shield" d="M200 112l18 7v12c0 11-8 19-18 23-10-4-18-12-18-23v-12z"/>
-          <text x="200" y="46">AI agent</text><text x="120" y="215">agent 01</text><text x="280" y="215">agent 02</text>
+          <path class="shield" d="M200 110l18 7v12c0 11-8 19-18 23-10-4-18-12-18-23v-12z"/>
+          <text x="200" y="42">AI agent</text><text x="120" y="211">agent 01</text><text x="280" y="211">agent 02</text>
         </svg>
       </div>
       <div class="feature-text">
-        <p class="meta">2026 · Team project · IEEE TSYP14</p>
+        <p class="meta">2026 · Team NextGuard · IEEE TSYP14</p>
         <h3>Industrial CyberGuard</h3>
-        <p>Security monitoring for a simulated industrial (OT) environment, built by our team NextGuard with Scrum. Selected for phase 2 of the IAS Challenge at TSYP14 (IEEE).</p>
+        <p>Threat monitoring for a simulated industrial (OT) environment, run with Scrum. Selected for phase 2 of the IAS Challenge at TSYP14.</p>
         <ul class="points">
-          <li>K3s cluster of three Ubuntu VMs, with the Wazuh 4.14 manager on the SOC master node and agents on two workers.</li>
+          <li>K3s cluster of three Ubuntu VMs: Wazuh 4.14 on the SOC master, agents on two workers.</li>
           <li>File integrity monitoring and event collection across the cluster.</li>
-          <li>SecurityAgentAI: a local LLM agent (Ollama) that explains and ranks alerts to cut the time to detect.</li>
+          <li>SecurityAgentAI: a local LLM agent on Ollama that explains and ranks alerts to cut the time to detect.</li>
         </ul>
         <p class="tags">Wazuh · K3s · Ollama · FIM · Scrum</p>
       </div>
@@ -196,7 +229,7 @@
         <svg class="glyph" viewBox="0 0 120 48" aria-hidden="true"><path d="M6 24H114"/><circle cx="14" cy="24" r="7"/><circle cx="44" cy="24" r="7"/><circle class="hot" cx="74" cy="24" r="7"/><circle cx="104" cy="24" r="7"/></svg>
         <p class="meta">2025 · Internship · Médina La Paix</p>
         <h3>DevSecOps AI pipeline</h3>
-        <p>A Jenkins pipeline that builds, scans and deploys a website: SonarQube, OWASP Dependency-Check, Hadolint, Trivy and Dockle, then Kubernetes and Grafana. LLaMA 3.2 running on Ollama turns each run's security reports into a short readable summary.</p>
+        <p>A Jenkins pipeline that builds, scans and deploys a website: SonarQube, OWASP Dependency-Check, Hadolint, Trivy and Dockle, then Kubernetes and Grafana. LLaMA 3.2 on Ollama turns each run's security reports into a short readable summary.</p>
         <a class="more" href="https://github.com/OmarHdf/Medina-Website" target="_blank" rel="noopener">Code on GitHub</a>
       </article>
       <article>
@@ -212,26 +245,43 @@
         <p>A web app to find and rent homes in Tunisia. Docker Compose, a Caddy reverse proxy with local HTTPS, and a PostgreSQL database kept apart from the app to protect user data.</p>
       </article>
       <article>
-        <svg class="glyph" viewBox="0 0 120 48" aria-hidden="true"><rect x="6" y="4" width="72" height="40" rx="4"/><path d="M16 16H52M16 26H66M16 34H40"/><circle class="hot" cx="100" cy="16" r="9"/><path d="M88 44c2-9 22-9 24 0"/></svg>
-        <p class="meta">Oct 2026 · Trainer · IEEE SB iTeam University</p>
-        <h3>iTeam TechPlus DevSecOps bootcamp</h3>
-        <p>I taught engineering students how to add security checks to a pipeline: static analysis with SonarQube and dynamic scans with OWASP ZAP, both running in GitHub Actions.</p>
+        <svg class="glyph" viewBox="0 0 120 48" aria-hidden="true"><path d="M6 40L30 16L50 30L78 8L114 28"/><circle class="hot" cx="78" cy="8" r="5"/><circle cx="30" cy="16" r="4"/><circle cx="50" cy="30" r="4"/></svg>
+        <p class="meta">2026 · Freelance</p>
+        <h3>SDN routing evaluation</h3>
+        <p>Network simulation and evaluation for a research client: software-defined routing tested in Mininet with a Ryu controller, packaged with Docker and compared against classic routing.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section id="pipeline" class="band dark">
+<section id="ai" class="band alt">
   <div class="wrap">
+    <p class="cmd"><i>$</i> ollama run security-agent</p>
+    <h2>Try my alert triage agent</h2>
+    <p class="intro">This is how SecurityAgentAI helps an analyst. Pick an alert. The answers in this demo are pre-written; the real agent runs on a local model, so no log ever leaves the lab.</p>
+    <div class="triage">
+      <div class="alerts" id="alerts"></div>
+      <div class="answer" id="answer" aria-live="polite">
+        <p class="answer-head">security-agent · waiting for an alert</p>
+        <p class="answer-body">Select an alert to see the triage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pipeline" class="band">
+  <div class="wrap">
+    <p class="cmd"><i>$</i> cat Jenkinsfile</p>
     <h2>How I ship secure code</h2>
-    <p class="intro">The pipeline I build on every project. Pick a stage to see the tool and what it stops.</p>
+    <p class="intro">The pipeline I build and teach. Pick a stage to see the tool and what it stops.</p>
     <div class="stages scroll" id="stages" role="tablist" aria-label="Pipeline stages"></div>
     <div class="stage-detail" id="stage-detail" role="tabpanel" aria-live="polite"></div>
   </div>
 </section>
 
-<section id="experience" class="band">
+<section id="experience" class="band alt">
   <div class="wrap">
+    <p class="cmd"><i>$</i> history | grep intern</p>
     <h2>Experience</h2>
     <div class="timeline">
       <article>
@@ -239,7 +289,7 @@
         <div>
           <h3>Cybersecurity intern, CIMS</h3>
           <ul class="points">
-            <li>Worked with EDR tools and Wazuh SIEM/XDR on endpoint security, event analysis and system monitoring.</li>
+            <li>Worked with EDR tools and Wazuh SIEM/XDR on endpoint security, event analysis and monitoring.</li>
             <li>Deployed and troubleshot security agents, services and VM networking in a SOC lab on Linux and K3s.</li>
             <li>Centralized events, monitored nodes and flagged suspicious activity.</li>
           </ul>
@@ -266,20 +316,6 @@
         </div>
       </article>
     </div>
-  </div>
-</section>
-
-<section id="skills" class="band tint">
-  <div class="wrap">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div><h3>DevSecOps and CI/CD</h3><p>Jenkins, GitHub Actions, Git, SonarQube, OWASP ZAP, OWASP Dependency-Check, Trivy, Dockle, Hadolint</p></div>
-      <div><h3>SOC and monitoring</h3><p>Wazuh SIEM/XDR, EDR, log analysis, file integrity monitoring, vulnerability management, Grafana, Prometheus</p></div>
-      <div><h3>Containers and cloud</h3><p>Docker, Docker Compose, Kubernetes, K3s, Minikube, OpenStack, KVM/QEMU/libvirt, VMware, AWS Academy</p></div>
-      <div><h3>AI for security</h3><p>Local LLMs with Ollama, AI agents for alert triage and report summaries</p></div>
-      <div><h3>Systems and networks</h3><p>Linux (Ubuntu, Debian), Bash, SSH, VPN, TCP/IP, Cisco routing and switching</p></div>
-      <div><h3>Code and methods</h3><p>Python, YAML, SQL, PostgreSQL, Caddy, Scrum, technical writing</p></div>
-    </div>
 
     <div class="trio">
       <div>
@@ -293,19 +329,18 @@
       <div>
         <h3>Certifications</h3>
         <ul class="plain">
-          <li><b>Cisco CCNA 1, 2 and 3</b><span>Networking Academy</span></li>
-          <li><b>Cisco CyberOps</b><span>CyberObs track</span></li>
+          <li><b>Cisco CCNA 1, 2 and 3</b></li>
+          <li><b>Cisco CyberOps</b></li>
           <li><b>Cisco DevNet</b></li>
           <li><b>AWS Academy Graduate</b><span>Cloud Developing</span></li>
         </ul>
       </div>
       <div>
-        <h3>Languages and community</h3>
+        <h3>Languages</h3>
         <ul class="plain">
           <li><b>Arabic</b><span>Native</span></li>
           <li><b>French</b><span>Fluent (C1)</span></li>
           <li><b>English</b><span>Professional, preparing IELTS (target B2+)</span></li>
-          <li><b>IEEE member</b><span>Student Branch, iTeam University</span></li>
         </ul>
       </div>
     </div>
@@ -316,16 +351,18 @@
   <div class="wrap about-grid">
     <img src="assets/omar.webp" alt="Portrait of Omar Hedfi" width="280" height="280" loading="lazy">
     <div>
-      <h2>A bit about me</h2>
-      <p>I studied networks in Kairouan and now study engineering in Tunis. I like security work that you can see running: a pipeline that blocks a vulnerable image, a dashboard that lights up when a file changes, an agent that explains an alert in plain words.</p>
-      <p>I learn by building labs, then I teach what I learn, most recently at the iTeam TechPlus bootcamp. I take part in IEEE competitions with my student branch, and I am looking for a team where security and automation are part of everyday engineering.</p>
+      <p class="cmd"><i>$</i> cat about.md</p>
+      <h2>Security you can see running</h2>
+      <p>I like security work that shows itself: a pipeline that blocks a vulnerable image, a dashboard that lights up when a file changes, an agent that explains an alert in plain words.</p>
+      <p>I learn by building labs, then I teach what I learn. In 2027 I lead the IEEE iTeam University Student Branch, and I am looking for a team where security, automation and AI are part of everyday engineering.</p>
     </div>
   </div>
 </section>
 
 <section id="contact" class="band hot">
   <div class="wrap">
-    <h2>Let's talk about your team or project</h2>
+    <p class="cmd"><i>$</i> ./hire-omar.sh</p>
+    <h2>Let's build something secure together</h2>
     <p class="intro">Internship, freelance mission or remote role: send a short note and I will get back to you.</p>
     <div class="mail-row">
       <a class="mail" href="mailto:omarhedfi99@gmail.com">omarhedfi99@gmail.com</a>
@@ -338,6 +375,17 @@
       <li><a href="https://www.youtube.com/channel/UCsKB5IwBz2MHwzIxjD1GY-g" target="_blank" rel="noopener">YouTube<span>My channel</span></a></li>
       <li><p>Based in<span>Tunis, Tunisia · UTC+1</span></p></li>
     </ul>
+
+    <div class="term" id="term">
+      <div class="term-bar"><span></span><span></span><span></span><p>guest@hedfi.dev · type help</p></div>
+      <ol class="term-out" id="term-out" aria-live="polite">
+        <li>Welcome. Try <b>help</b>, <b>whoami</b>, <b>availability</b> or <b>sudo hire omar</b>.</li>
+      </ol>
+      <form class="term-in" id="term-form" autocomplete="off">
+        <label for="term-input">guest@hedfi:~$</label>
+        <input id="term-input" name="cmd" type="text" spellcheck="false" autocapitalize="off">
+      </form>
+    </div>
   </div>
 </section>
 
@@ -346,7 +394,7 @@
 <footer class="foot">
   <div class="wrap bar">
     <p>&copy; <span id="year">2026</span> Omar HEDFI. All rights reserved.</p>
-    <a href="#home">Back to top</a>
+    <a href="#whoami">Back to top</a>
   </div>
 </footer>
 

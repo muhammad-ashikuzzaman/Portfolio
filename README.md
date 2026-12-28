@@ -13,8 +13,8 @@ The site says what I do, what I have built, and that I am open to:
 | File | Role |
 | --- | --- |
 | `index.html` | All the content, readable without JavaScript and by search engines |
-| `styles.css` | Design: vermilion, black and white, light and dark themes |
-| `script.js` | Animated SOC map feed, interactive pipeline explainer, copy email, scroll reveal |
+| `styles.css` | Design: a security console at night, black and vermilion |
+| `script.js` | Pipeline-style navigation, live lab feed, AI triage demo, pipeline explainer, interactive terminal, copy email |
 | `assets/` | Portrait and favicon |
 | `vercel.json` | Security headers (strict CSP, HSTS, no framing, no sniffing) |
 
@@ -38,7 +38,7 @@ GitHub Pages and Netlify work too: publish the repository root as is.
 
 ## Editing the content
 
-All text lives in `index.html`, section by section (`#open`, `#work`, `#pipeline`, `#experience`, `#skills`, `#contact`). The pipeline stages and the simulated event feed are short arrays at the top of `script.js`.
+All text lives in `index.html`, section by section (`#open`, `#work`, `#pipeline`, `#experience`, `#skills`, `#contact`). The event feed, the AI triage demo answers, the pipeline stages and the terminal commands are short arrays and objects in `script.js`.
 
 ## Copyright
 
