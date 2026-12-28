@@ -1,114 +1,45 @@
-# AI-Powered Portfolio Website
+# Omar Hedfi, portfolio
 
-A modern, interactive portfolio website built with Next.js, React, and TypeScript, featuring AI-powered components and smooth animations. The site includes an intelligent chat assistant powered by Google's Gemini AI model.
+Personal website of **Omar Hedfi**, cybersecurity engineering student (DevSecOps, SOC and applied AI) based in Tunis.
 
-<img src="public/imgs/website.png" alt="Website Screenshot" />
+The site says what I do, what I have built, and that I am open to:
 
-## Features
+- an end-of-studies internship (PFE), 1 February to 5 June 2027, in SOC or DevSecOps with AI
+- freelance missions
+- remote jobs, full-time or part-time
 
-- 🤖 **AI Chat Assistant** - Interactive chat powered by Google Gemini
-- 🚀 **Interactive Code Typing Animation** - Dynamic code display with syntax highlighting
-- 💻 **Responsive Design** - Optimized for all devices from mobile to desktop
-- 🎨 **Modern UI/UX** - Clean, professional interface with smooth animations
-- 🤖 **AI Integration** - AI-powered features and chat assistant
-- 📱 **Mobile-First Approach** - Fully responsive with tailored mobile experience
-- 🌙 **Dark Mode** - Sleek dark theme for optimal viewing
-- ⚡ **Performance Optimized** - Fast loading and smooth transitions
+## What is inside
 
-## Tech Stack
+| File | Role |
+| --- | --- |
+| `index.html` | All the content, readable without JavaScript and by search engines |
+| `styles.css` | Design: a security console at night, black and vermilion |
+| `script.js` | Pipeline-style navigation, live lab feed, AI triage demo, pipeline explainer, interactive terminal, copy email |
+| `assets/` | Portrait and favicon |
+| `vercel.json` | Security headers (strict CSP, HSTS, no framing, no sniffing) |
 
-- **Framework**: Next.js
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Code Highlighting**: Prism React Renderer
-- **UI Components**: Custom components with shadcn/ui
-- **AI Model**: Google Gemini
-- **Deployment**: [Your deployment platform]
+No framework, no build step and no dependencies: nothing to patch, nothing to scan, a fast page. The strict Content Security Policy allows only the site's own scripts and Google Fonts.
 
-## Getting Started
+## Preview locally
 
-1. **Clone the repository**
+```bash
+python3 -m http.server 8080
+```
 
-   ```bash
-   git clone https://github.com/agakadela/my-website.git
-   cd ai-portfolio
-   ```
+Then open http://localhost:8080.
 
-2. **Install dependencies**
+## Deploy on Vercel
 
-   ```bash
-   npm install
-   # or
-   yarn install
-   # or
-   pnpm install
-   ```
+1. In Vercel, open the existing project (or **Add New > Project**) and pick this repository.
+2. Framework preset: **Other**. Build command: empty. Output directory: `.` (the repository root).
+3. Deploy. `vercel.json` adds the security headers automatically.
 
-3. **Set up environment variables**
+GitHub Pages and Netlify work too: publish the repository root as is.
 
-   ```bash
-   # Create a .env.local file with the following variables:
-   RESEND_API_KEY=your_resend_api_key
-   GOOGLE_API_KEY=your_gemini_api_key
-   ```
+## Editing the content
 
-4. **Start the development server**
+All text lives in `index.html`, section by section (`#open`, `#work`, `#pipeline`, `#experience`, `#skills`, `#contact`). The event feed, the AI triage demo answers, the pipeline stages and the terminal commands are short arrays and objects in `script.js`.
 
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   ```
+## Copyright
 
-5. **Build for production**
-   ```bash
-   npm run build
-   # or
-   yarn build
-   ```
-
-## Project Structure
-
-- `app/` - Next.js app directory and API routes
-- `components/` - React components
-  - `layout/` - Layout components (header, footer, etc.)
-  - `sections/` - Page sections (home, about, etc.)
-  - `ui/` - Reusable UI components
-- `data/` - Static data and content
-- `hooks/` - Custom React hooks
-- `lib/` - Utility functions
-- `public/` - Static assets
-- `styles/` - Global styles
-
-## Environment Variables
-
-The following environment variables are required:
-
-- `RESEND_API_KEY` - API key for email service
-- `GOOGLE_API_KEY` - API key for Gemini Pro AI (required for chat assistant)
-
-## Contact
-
-Aga Kadela
-
-- Website: [agakadela.com](https://agakadela.com)
-- Email: aga.kadela.dev@gmail.com
-- GitHub: [@agakadela](https://github.com/agakadela)
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- [Next.js](https://nextjs.org)
-- [Tailwind CSS](https://tailwindcss.com)
-- [Framer Motion](https://www.framer.com/motion)
-- [shadcn/ui](https://ui.shadcn.com)
-- [Google Gemini](https://deepmind.google/technologies/gemini/)
-- [Resend](https://resend.com)
-
----
-
-Made with ❤️ by Aga Kadela
+Copyright (c) 2026 Omar HEDFI. All rights reserved. See [LICENSE](LICENSE).
